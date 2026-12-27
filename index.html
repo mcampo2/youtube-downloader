@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+  <script defer src="renderer.js"></script>
+  <meta charset="utf-8">
+  <title>YouTube Downloader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img class="logo" src="assets/logo.svg" alt="">
+    <h1>YouTube Downloader</h1>
+    <button id="show" hidden>Open File Location</button>
+  </header>
+  <main>
+    <label for="url">Video URL</label>
+    <input id="url" type="url" placeholder="https://www.youtube.com/watch?v=…">
+    <button id="paste">
+      <svg viewBox="0 0 16 16"><path fill="#bc9154" stroke="#856536" d="M2 2h11v12H2z"/><path fill="#ddd" stroke="#666" d="M5 1h5v3H5z"/><path fill="white" stroke="#888" d="M6 6h9v9H6z"/><path stroke="#aaa" d="M8 9h5m-5 3h5"/></svg>
+      Paste
+    </button>
+    <label for="format">Format</label>
+    <div class="options">
+      <select id="format"><option value="mp4">MP4 (Video)</option><option value="webm">WebM (Video)</option><option value="mp3">MP3 (Audio)</option></select>
+      <label for="quality">Quality</label>
+      <select id="quality"><option>1080p (Full HD)</option><option>720p (HD)</option><option>480p</option></select>
+    </div>
+    <label for="folder">Save to</label>
+    <div class="folder">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <defs>
+          <linearGradient id="folder-blue" x2="0" y2="1">
+            <stop stop-color="#aec9e5"/>
+            <stop offset=".22" stop-color="#80a4cc"/>
+            <stop offset="1" stop-color="#4b76ab"/>
+          </linearGradient>
+        </defs>
+        <path fill="#fafafa" stroke="#888a85" stroke-linejoin="round"
+              d="M1.5 6V2.5h6l1 1h6V6Z"/>
+        <rect x=".5" y="5.5" width="15" height="9" rx=".6"
+              fill="url(#folder-blue)" stroke="#28558e"/>
+        <path fill="none" stroke="white" stroke-opacity=".35" d="M1.5 13V6.5h13V13"/>
+      </svg>
+      <input id="folder" readonly value="~/Downloads">
+    </div>
+    <button id="browse">Browse…</button>
+  </main>
+  <section>
+    <div id="title"></div>
+    <progress hidden max="100"></progress>
+  </section>
+  <footer>
+    <span role="status" class="status">Ready</span>
+    <button id="cancel" hidden>Cancel</button>
+    <button class="download" disabled>
+      <svg viewBox="0 0 16 16"><path fill="white" d="M6 1h4v6h4l-6 6-6-6h4zM1 13h2v1h10v-1h2v3H1z"/></svg>
+      Download
+    </button>
+  </footer>
+</body>
+</html>

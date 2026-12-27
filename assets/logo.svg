@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46" height="34" viewBox="-2 -2 46 34">
+  <defs>
+    <linearGradient id="green" x2="0" y2="1">
+      <stop stop-color="#b9ef72"/>
+      <stop offset=".48" stop-color="#8ae234"/>
+      <stop offset="1" stop-color="#4e9a06"/>
+    </linearGradient>
+    <linearGradient id="red" x2="0" y2="1">
+      <stop stop-color="#fa4541"/>
+      <stop offset="1" stop-color="#ce1314"/>
+    </linearGradient>
+    <filter id="shadow" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="1" stdDeviation=".5" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <rect x=".5" y=".5" width="41" height="29" rx="7.5" fill="url(#red)" stroke="#ac1919" filter="url(#shadow)"/>
+  <path fill="#ff9893" d="M1 8a7 7 0 0 1 7-7h26a7 7 0 0 1 7 7v1a7 7 0 0 0-7-7H8a7 7 0 0 0-7 7Z"/>
+  <path fill="white" d="M16.5 8v14l12-7Z"/>
+  <g stroke-linejoin="round" filter="url(#shadow)">
+    <path d="M32.5 13.5h6v8h4l-7 9-7-9h4Z" fill="url(#green)" stroke="#326004"/>
+    <path d="M33.5 14.5h4v8h3l-5 6.4-5-6.4h3Z" fill="none" stroke="white" stroke-opacity=".55"/>
+  </g>
+</svg>
